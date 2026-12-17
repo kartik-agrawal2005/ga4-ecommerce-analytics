@@ -1,0 +1,31 @@
+device,channel,audience,visits,views,carts,checkouts,completions,purchases
+desktop,Direct,First observed,37361,7729,1298,378,152,271
+desktop,Direct,Returning,11290,2673,678,309,198,348
+desktop,Google CPC,First observed,8342,1672,243,77,39,67
+desktop,Google CPC,Returning,777,204,66,27,19,31
+desktop,Google organic,First observed,53952,11001,1649,498,215,371
+desktop,Google organic,Returning,11190,2694,672,293,184,316
+desktop,Other / masked,First observed,48679,10023,1646,513,211,378
+desktop,Other / masked,Returning,20661,5023,1294,579,372,651
+desktop,Self-referral,First observed,8571,1904,274,91,44,91
+desktop,Self-referral,Returning,8119,1896,483,210,133,225
+mobile,Direct,First observed,25328,5084,840,301,142,217
+mobile,Direct,Returning,7640,1826,457,186,125,218
+mobile,Google CPC,First observed,5602,1081,167,49,20,37
+mobile,Google CPC,Returning,534,135,40,14,6,15
+mobile,Google organic,First observed,37007,7473,1185,349,163,280
+mobile,Google organic,Returning,8038,1978,526,241,155,262
+mobile,Other / masked,First observed,33371,6886,1113,349,157,273
+mobile,Other / masked,Returning,14156,3367,855,365,232,439
+mobile,Self-referral,First observed,5867,1301,211,69,35,63
+mobile,Self-referral,Returning,5642,1370,379,178,115,191
+tablet,Direct,First observed,1420,272,37,9,4,10
+tablet,Direct,Returning,420,94,27,16,11,15
+tablet,Google CPC,First observed,338,68,14,5,3,3
+tablet,Google CPC,Returning,24,7,2,2,0,0
+tablet,Google organic,First observed,2082,421,66,19,7,12
+tablet,Google organic,Returning,409,96,24,11,5,9
+tablet,Other / masked,First observed,1909,420,63,18,8,15
+tablet,Other / masked,Returning,750,159,41,18,15,25
+tablet,Self-referral,First observed,325,79,10,5,1,2
+tablet,Self-referral,Returning,325,84,20,8,7,13

@@ -1,0 +1,119 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "e6f492f4f1082cab4a67",
+  "position": {
+    "x": 20,
+    "y": 170,
+    "width": 655,
+    "height": 310,
+    "z": 190,
+    "tabOrder": 190
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "audience"
+                }
+              },
+              "queryRef": "Funnel.audience",
+              "nativeQueryRef": "audience"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Product views"
+                }
+              },
+              "queryRef": "Funnel.Product views",
+              "nativeQueryRef": "Product views"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Cart sessions"
+                }
+              },
+              "queryRef": "Funnel.Cart sessions",
+              "nativeQueryRef": "Cart sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Checkout sessions"
+                }
+              },
+              "queryRef": "Funnel.Checkout sessions",
+              "nativeQueryRef": "Checkout sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Full path"
+                }
+              },
+              "queryRef": "Funnel.Full path",
+              "nativeQueryRef": "Full path"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Ordered session counts by customer group'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

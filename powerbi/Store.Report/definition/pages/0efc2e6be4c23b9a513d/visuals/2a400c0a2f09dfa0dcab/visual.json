@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "2a400c0a2f09dfa0dcab",
+  "position": {
+    "x": 20,
+    "y": 320,
+    "width": 465,
+    "height": 375,
+    "z": 340,
+    "tabOrder": 340
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "device"
+                }
+              },
+              "queryRef": "Funnel.device",
+              "nativeQueryRef": "device"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Session conversion"
+                }
+              },
+              "queryRef": "Funnel.Session conversion",
+              "nativeQueryRef": "Session conversion"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Purchase rate by device'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "d36cecd205e6706fefa7",
+  "position": {
+    "x": 692,
+    "y": 170,
+    "width": 560,
+    "height": 310,
+    "z": 862,
+    "tabOrder": 862
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "device"
+                }
+              },
+              "queryRef": "Funnel.device",
+              "nativeQueryRef": "device"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "View to cart"
+                }
+              },
+              "queryRef": "Funnel.View to cart",
+              "nativeQueryRef": "View to cart"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Cart to checkout"
+                }
+              },
+              "queryRef": "Funnel.Cart to checkout",
+              "nativeQueryRef": "Cart to checkout"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Checkout to purchase"
+                }
+              },
+              "queryRef": "Funnel.Checkout to purchase",
+              "nativeQueryRef": "Checkout to purchase"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Progression between steps'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

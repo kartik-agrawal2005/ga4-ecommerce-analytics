@@ -1,0 +1,17 @@
+{
+  "inclusive_completions": 2834,
+  "users_exposed": 61252,
+  "users_carted": 10062,
+  "events": 4295584,
+  "missing_session_or_user": 0,
+  "excluded_rows": 0,
+  "date_mismatches": 0,
+  "unique_ids": 270154,
+  "purchase_events": 5692,
+  "missing_order_ids": 906,
+  "retained_orders": 5372,
+  "buyers": 4419,
+  "cross_user_order_ids": 15,
+  "tied_steps": 25101,
+  "per_arm": 22073
+}

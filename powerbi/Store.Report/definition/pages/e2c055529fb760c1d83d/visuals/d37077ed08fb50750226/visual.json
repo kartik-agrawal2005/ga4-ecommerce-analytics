@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "d37077ed08fb50750226",
+  "position": {
+    "x": 852,
+    "y": 14,
+    "width": 402,
+    "height": 144,
+    "z": 866,
+    "tabOrder": 866
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "audience"
+                }
+              },
+              "queryRef": "Funnel.audience",
+              "nativeQueryRef": "audience"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Customer group'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
