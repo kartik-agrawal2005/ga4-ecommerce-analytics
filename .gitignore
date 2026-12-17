@@ -1,0 +1,13 @@
+data/
+*.parquet
+*.zip
+__pycache__/
+.venv/
+.env
+.pbi/
+*.pbix
+*.abf
+*.pem
+*.key
+*.pdf
+*.docx
